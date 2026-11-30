@@ -7,7 +7,7 @@ Actuellement en **Bachelor Concepteur Développeur d’Applications** au **CESI*
 ## À propos de moi
 
 Je m'appelle **Logan**, j'ai **21 ans**, et je suis passionné par le développement logiciel, web et mobile.  
-Après un **Bac Pro Systèmes Numériques** au lycée Rompsay (La Rochelle), un **BTS SIO option SLAM** au Lycée Merleau Ponty (Rochefort), une **Licence Concepteur Développeur d'Application** au CESI (Lagord), je poursuis mes études en **Manager en architecture et applications logicielles des SI** au CESI (Lagord)
+Après un **Bac Pro Systèmes Numériques** au lycée Rompsay (La Rochelle), un **BTS SIO option SLAM** au Lycée Merleau Ponty (Rochefort), une **Licence Concepteur Développeur d'Application** au CESI (Lagord), je poursuis mes études en **Manager en architecture et applications logicielles des SI** au CESI (Lagord)  
 Curieux, motivé et autonome, j’apprends rapidement et j’aime expérimenter de nouvelles technos.  
 
 
