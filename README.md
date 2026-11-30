@@ -1,6 +1,6 @@
 # Bienvenue sur mon profil !
 
-Actuellement en **Bachelor Concepteur Développeur d’Applications** au **CESI** en alternance avec l'entreprise Numérisk. | Passionné de dev & nouvelles technologies
+Actuellement en **Mastère Manager en architecture et applications logicielles des SI** au **CESI** en alternance avec l'entreprise Numérisk. | Passionné de dev & nouvelles technologies
 
 ---
 
